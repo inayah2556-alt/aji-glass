@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estimasi Harga - Aji Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATOR BAR ================= -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-box">
+        <img src="gambar/logo-aji-glass.png" alt="Logo Aji Glass" class="logo-img" />
+      </div>
+      <span>AJI GLASS</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="estimasi-harga.html" class="active">Estimasi Harga</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-btn" id="searchToggle" aria-label="Cari produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Cari nama produk kaca..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= HALAMAN 4 - ESTIMASI HARGA ================= -->
+  <main class="container estimator-page">
+    <div class="estimator-header">
+      <h1>estimasi harga</h1>
+      <p>Masukkan ukuran lebar dan panjang (cm), pilih jenis kaca dan ketebalan, lalu klik hitung estimasi.</p>
+    </div>
+
+    <div class="estimator-layout">
+      <!-- Form Kalkulator di Kiri -->
+      <form class="estimator-form-card" id="estimatorForm">
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="inputLebar">Lebar (cm)</label>
+            <input type="number" id="inputLebar" min="1" step="any" placeholder="Contoh: 80" required />
+          </div>
+
+          <div class="form-field">
+            <label for="inputPanjang">Panjang (cm)</label>
+            <input type="number" id="inputPanjang" min="1" step="any" placeholder="Contoh: 120" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="selectJenisKaca">Jenis / Kategori Kaca</label>
+            <select id="selectJenisKaca"></select>
+          </div>
+
+          <div class="form-field">
+            <label for="selectKetebalan">Ketebalan</label>
+            <select id="selectKetebalan"></select>
+          </div>
+        </div>
+
+        <div class="form-checkbox-row">
+          <label class="checkbox-label">
+            <input type="checkbox" id="checkboxPemasangan" />
+            <span>Sertakan opsi pemasangan di lokasi</span>
+          </label>
+        </div>
+
+        <div class="form-actions-row">
+          <button type="submit" class="btn-hitung-estimasi" id="btnHitungEstimasi">
+            hitung estimasi
+          </button>
+          <button type="button" class="btn-reset-estimasi" id="btnResetEstimasi">
+            reset
+          </button>
+        </div>
+      </form>
+
+      <!-- Ringkasan Hasil di Kanan -->
+      <aside class="estimator-result-card" id="estimatorResultCard">
+        <h2>Ringkasan Estimasi</h2>
+        <p class="result-placeholder-note" id="resultEmptyNote">
+          Belum ada perhitungan. Isi lebar &amp; panjang (cm) lalu tekan <strong>hitung estimasi</strong>.
+        </p>
+
+        <div class="result-breakdown" id="resultBreakdown" style="display: none;">
+          <div class="result-item">
+            <span>Jenis &amp; Ketebalan</span>
+            <strong id="resJenisTebal">-</strong>
+          </div>
+          <div class="result-item">
+            <span>Ukuran (cm)</span>
+            <strong id="resUkuranCm">-</strong>
+          </div>
+          <div class="result-item">
+            <span>Luas Area</span>
+            <strong id="resLuasM2">-</strong>
+          </div>
+          <div class="result-item">
+            <span>Harga per m&sup2;</span>
+            <strong id="resHargaM2">-</strong>
+          </div>
+          <div class="result-item">
+            <span>Opsi Pemasangan</span>
+            <strong id="resPemasangan">-</strong>
+          </div>
+
+          <div class="result-total-box">
+            <span>Perkiraan Total Estimasi</span>
+            <strong id="resTotalHarga">Rp 0</strong>
+          </div>
+
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-wa-estimasi" id="btnWaEstimasi">
+            Konsultasi &amp; Kirim Estimasi via WhatsApp
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="estimator-disclaimer">
+      <strong>Catatan:</strong> Perhitungan ini merupakan estimasi awal dan bukan harga final yang mengikat. Harga akhir dapat menyesuaikan stok barang, potongan ukuran/sisa bahan, merek pilihan, serta kondisi atau jarak pemasangan di lokasi.
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Aji Glass - Penjualan, Pemotongan &amp; Pemasangan Kaca Jepara.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

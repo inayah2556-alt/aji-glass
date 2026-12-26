@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda - Aji Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATOR BAR ================= -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-box">
+        <img src="gambar/logo-aji-glass.png" alt="Logo Aji Glass" class="logo-img" />
+      </div>
+      <span>AJI GLASS</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html" class="active">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="estimasi-harga.html">Estimasi Harga</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-btn" id="searchToggle" aria-label="Cari produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <!-- Kotak Pencarian Produk -->
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Cari nama produk kaca..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <!-- Tombol Hamburger untuk HP -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= BAGIAN ATAS (HERO) ================= -->
+  <section class="hero-section">
+    <div class="hero-text">
+      <span class="hero-tag">Sejak 2005 &bull; Pekalongan, Jepara</span>
+      <h1>Presisi Kaca untuk <span>Bangunan &amp; Furnitur</span></h1>
+      <p>
+        Aji Glass menyediakan berbagai jenis kaca lembaran dan produk kaca jadi dengan layanan pemotongan presisi sesuai ukuran serta pemasangan langsung di lokasi pelanggan.
+      </p>
+    </div>
+
+    <!-- Gambar Tumpukan Kaca dengan Ujung Bergradasi ke Background -->
+    <div class="hero-visual">
+      <img src="gambar/hero-kaca.jpg" alt="Tumpukan kaca bening Aji Glass" class="hero-bg-img" />
+    </div>
+  </section>
+
+  <!-- ================= JELAJAHI PRODUK ================= -->
+  <main class="container explore-section">
+    <div class="section-header">
+      <h2>Jelajahi Produk</h2>
+      <a href="produk.html" class="btn-lihat-semua">Lihat Semua &rsaquo;</a>
+    </div>
+
+    <div class="carousel-wrapper">
+      <button class="arrow-btn" id="homePrevBtn" aria-label="Produk sebelumnya">&#10094;</button>
+
+      <!-- 4 Kartu Produk dirender lewat script.js -->
+      <div class="product-grid-4" id="homeProductGrid"></div>
+
+      <button class="arrow-btn" id="homeNextBtn" aria-label="Produk berikutnya">&#10095;</button>
+    </div>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    &copy; 2026 Aji Glass - Penjualan, Pemotongan &amp; Pemasangan Kaca Jepara.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami - Aji Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATOR BAR ================= -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-box">
+        <img src="gambar/logo-aji-glass.png" alt="Logo Aji Glass" class="logo-img" />
+      </div>
+      <span>AJI GLASS</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="estimasi-harga.html">Estimasi Harga</a>
+      <a href="tentang-kami.html" class="active">Tentang Kami</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-btn" id="searchToggle" aria-label="Cari produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Cari nama produk kaca..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= HALAMAN 5 - TENTANG KAMI ================= -->
+  <main class="container about-page">
+    <section class="about-hero-card">
+      <span class="about-badge">Sejak 2005 &bull; Pekalongan, Batealit, Jepara</span>
+      <h1>tentang aji glass</h1>
+      <p class="about-lead">
+        Aji Glass melayani penjualan kaca lembaran, pemotongan presisi sesuai kebutuhan ukuran, pembuatan produk kaca jadi, serta pemasangan langsung di lokasi untuk rumah, bangunan komersial, dan industri furnitur Jepara.
+      </p>
+
+      <div class="about-story-grid">
+        <div class="about-panel">
+          <h2>Perjalanan &amp; Komitmen</h2>
+          <p>
+            Berlokasi di selatan Balai Desa Pekalongan, Kauman, Kecamatan Batealit, Kabupaten Jepara, Aji Glass hadir membantu pelanggan mendapatkan potongan kaca yang rapi, akurat, dan sesuai fungsi ruang.
+          </p>
+          <p>
+            Baik untuk kebutuhan harian seperti kaca jendela, cermin kamar mandi, dan etalase, maupun pesanan kustom untuk meja, partisi, dan cermin dekoratif, setiap pengerjaan diutamakan ketelitian ukurannya.
+          </p>
+        </div>
+
+        <div class="about-panel">
+          <h2>Keunggulan Layanan</h2>
+          <ul class="about-check-list">
+            <li><strong>Pemotongan Presisi:</strong> Disesuaikan dengan ukuran ruang, kusen, atau furnitur pesanan Anda.</li>
+            <li><strong>Pilihan Jenis &amp; Ketebalan:</strong> Tersedia kaca bening, cermin, riben, one way, es, moru, flora, hingga produk jadi.</li>
+            <li><strong>Dukungan Pemasangan:</strong> Tersedia layanan pasang di lokasi dengan penyesuaian kondisi lapangan.</li>
+            <li><strong>Konsultasi Ukuran &amp; Estimasi:</strong> Membantu mencocokkan ketebalan dan jenis kaca sesuai kegunaan.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-services-section">
+      <h2>Layanan Utama Kami</h2>
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Penjualan Kaca Lembaran</h3>
+          <p>Menyediakan berbagai jenis kaca lembaran dan cermin dengan pilihan ketebalan serta merek sesuai kebutuhan proyek.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Pemotongan Sesuai Ukuran</h3>
+          <p>Pemotongan kaca custom dengan ukuran presisi untuk jendela, daun meja, rak, partisi, dan kebutuhan furnitur.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Produk Kaca Jadi</h3>
+          <p>Pengerjaan produk kaca siap pakai seperti standing mirror, aquarium kaca, kaca tempel bevel, pigura cermin, dan motif custom.</p>
+        </article>
+
+        <article class="service-card">
+          <h3>Pemasangan di Lokasi</h3>
+          <p>Layanan pemasangan langsung di tempat pelanggan di area Jepara dan sekitarnya sesuai jadwal serta kondisi lokasi.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Aji Glass - Penjualan, Pemotongan &amp; Pemasangan Kaca Jepara.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

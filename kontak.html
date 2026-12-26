@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak - Aji Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATOR BAR ================= -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-box">
+        <img src="gambar/logo-aji-glass.png" alt="Logo Aji Glass" class="logo-img" />
+      </div>
+      <span>AJI GLASS</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="estimasi-harga.html">Estimasi Harga</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="kontak.html" class="active">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-btn" id="searchToggle" aria-label="Cari produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Cari nama produk kaca..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= HALAMAN 6 - KONTAK ================= -->
+  <main class="container contact-page">
+    <div class="contact-header">
+      <h1>kontak aji glass</h1>
+      <p>Hubungi kami untuk pemesanan potong kaca, produk kaca jadi, estimasi ukuran, maupun pemasangan di lokasi.</p>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Info Alamat, Jam Buka & Tautan Kontak di Kiri -->
+      <aside class="contact-info-card">
+        <h2>Informasi &amp; Lokasi</h2>
+
+        <div class="contact-detail-block">
+          <h3>Alamat Workshop</h3>
+          <p id="contactAddressText">
+            Selatan Balai Desa Pekalongan, Kauman, Kec. Batealit, Kab. Jepara, Jawa Tengah
+          </p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Balai+Desa+Pekalongan+Batealit+Jepara" target="_blank" rel="noopener noreferrer" class="contact-link-btn" id="contactMapsLink">
+            Buka di Google Maps
+          </a>
+        </div>
+
+        <div class="contact-detail-block">
+          <h3>WhatsApp &amp; Telepon</h3>
+          <p id="contactPhoneText">08157650471</p>
+          <a href="https://wa.me/628157650471" target="_blank" rel="noopener noreferrer" class="contact-link-btn" id="contactWaDirect">
+            Chat WhatsApp Langsung
+          </a>
+        </div>
+
+        <div class="contact-detail-block">
+          <h3>Jam Operasional</h3>
+          <ul class="contact-hours-list" id="contactHoursList">
+            <li>Senin - Jumat: 08.00 - 16.30 WIB</li>
+            <li>Sabtu - Minggu: 08.00 - 15.00 WIB</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Form Kirim Pesan ke WhatsApp di Kanan -->
+      <form class="contact-form-card" id="contactForm">
+        <h2>Kirim Pesan Cepat</h2>
+        <p class="contact-form-desc">
+          Isi detail keperluan kaca Anda di bawah ini, lalu klik kirim untuk meneruskannya ke WhatsApp Aji Glass.
+        </p>
+
+        <div class="form-field">
+          <label for="contactNama">Nama Anda</label>
+          <input type="text" id="contactNama" placeholder="Contoh: Budi" required />
+        </div>
+
+        <div class="form-field">
+          <label for="contactKeperluan">Keperluan / Jenis Produk</label>
+          <input type="text" id="contactKeperluan" placeholder="Contoh: Potong kaca bening 5 mm atau standing mirror" required />
+        </div>
+
+        <div class="form-field">
+          <label for="contactPesan">Detail Ukuran &amp; Catatan</label>
+          <textarea id="contactPesan" rows="4" placeholder="Tuliskan perkiraan ukuran (cm), jumlah, atau alamat pemasangan bila perlu..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-kirim-kontak">
+          kirim ke whatsapp
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Aji Glass - Penjualan, Pemotongan &amp; Pemasangan Kaca Jepara.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

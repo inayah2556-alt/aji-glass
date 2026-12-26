@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produk - Aji Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVIGATOR BAR ================= -->
+  <header class="navbar">
+    <a href="index.html" class="nav-brand">
+      <div class="logo-box">
+        <img src="gambar/logo-aji-glass.png" alt="Logo Aji Glass" class="logo-img" />
+      </div>
+      <span>AJI GLASS</span>
+    </a>
+
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html" class="active">Produk</a>
+      <a href="estimasi-harga.html">Estimasi Harga</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="search-btn" id="searchToggle" aria-label="Cari produk">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+
+      <!-- Kotak Pencarian Produk -->
+      <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Cari nama produk kaca..." />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+
+      <!-- Tombol Hamburger untuk HP -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= HALAMAN 2 - PRODUK ================= -->
+  <main class="container catalog-page">
+    <!-- Sidebar Kategori di Kiri -->
+    <aside class="category-sidebar">
+      <h2 class="sidebar-title">Kategori</h2>
+      <ul class="category-list" id="categorySidebarList"></ul>
+    </aside>
+
+    <!-- Konten Katalog di Kanan -->
+    <section class="catalog-content">
+      <!-- Bagian 1: Produk Kaca Jadi -->
+      <div class="catalog-block" id="blockProdukJadi">
+        <div class="catalog-block-header">
+          <h2>produk kaca jadi</h2>
+        </div>
+        <div class="carousel-wrapper">
+          <button class="arrow-btn" id="jadiPrevBtn" aria-label="Geser produk kaca jadi ke kiri">&#10094;</button>
+          <div class="catalog-grid" id="gridProdukJadi"></div>
+          <button class="arrow-btn" id="jadiNextBtn" aria-label="Geser produk kaca jadi ke kanan">&#10095;</button>
+        </div>
+      </div>
+
+      <!-- Bagian 2: Kaca Lembaran -->
+      <div class="catalog-block" id="blockKacaLembaran">
+        <div class="catalog-block-header">
+          <h2>kaca lembaran</h2>
+        </div>
+        <div class="carousel-wrapper">
+          <button class="arrow-btn" id="lembaranPrevBtn" aria-label="Geser kaca lembaran ke kiri">&#10094;</button>
+          <div class="catalog-grid" id="gridKacaLembaran"></div>
+          <button class="arrow-btn" id="lembaranNextBtn" aria-label="Geser kaca lembaran ke kanan">&#10095;</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    &copy; 2026 Aji Glass - Penjualan, Pemotongan &amp; Pemasangan Kaca Jepara.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
